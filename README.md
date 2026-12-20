@@ -38,6 +38,6 @@ Here is an example of the daily list format:
 
 | IP Address     | Target C2      | Open Ports | Score (Inbound/Outbound) | Country | Scan Time             |
 |----------------|----------------|------------|--------------------------|---------|-----------------------|
-| [35.198.68.209](https://www.criminalip.io/asset/report/35.198.68.209)  | c2_meshagent | 443 | Critical/Critical | de | 2026-12-17 22:15:14 |
-| [151.241.228.128](https://www.criminalip.io/asset/report/151.241.228.128)  | c2_mythic | 443 | Critical/Moderate | fr | 2026-11-20 07:45:13 |
-| [137.184.163.27](https://www.criminalip.io/asset/report/137.184.163.27)  | c2_mythic | 443 | Critical/Critical | ca | 2026-12-15 07:58:06 |
+| [38.47.97.219](https://www.criminalip.io/asset/report/38.47.97.219)  | c2_mythic | 443 | Critical/Critical | jp | 2026-12-11 08:29:11 |
+| [51.12.84.12](https://www.criminalip.io/asset/report/51.12.84.12)  | c2_meshagent | 443 | Critical/Critical | se | 2026-12-18 23:14:25 |
+| [34.248.168.66](https://www.criminalip.io/asset/report/34.248.168.66)  | c2_meshagent | 80 | Critical/Critical | ie | 2026-12-18 23:19:09 |
